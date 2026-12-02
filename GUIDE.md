@@ -27,3 +27,5 @@ corporate gift sets. Everything can be customised with the developer's logo.
   Arabic-language content has reached the most accounts so far.
 - **Carousels:** invite people to swipe ("Swipe to see inside →").
 - Never use the hashtag count above 5. Never invent prices, quantities or delivery times.
+- **National Day season is over (after 2 Dec 2026).** Don't mention National Day / Eid Al Etihad / "55 years" or use
+  #UAENationalDay / #EidAlEtihad. Skip any `theme: national_day` item that is still pending (set `status: "skipped"`).
