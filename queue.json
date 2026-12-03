@@ -85,18 +85,15 @@
    "time": "11:00",
    "format": "post",
    "files": [
-    "posts/at1-opt01-1.jpg",
-    "posts/at1-opt01-2.jpg"
-   ],
-   "status": "posted",
-   "media_id": "18041287427897791",
-   "posted_at": "2026-12-03T10:55:00+04:00",
-   "caption": "The first scent of a new home stays with a buyer long after handover day.\n\nThis leather case opens to a complete home fragrance set: hand wash, reed diffuser, linen spray and room scent, presented on soft suede. The case and every product inside can be customised and finished with your logo.\n\nA thoughtful key handover gift for Dubai developers who want new owners to feel at home from the first moment. ✨\n\nSwipe to see inside →\n\n📲 WhatsApp +971 58 804 8217 | sales@ncpuae.co\n\n#DubaiRealEstate #KeyHandover #PropertyHandover #WelcomeHome #DubaiProperty",
-   "delete_requested": "2026-12-03: user asked to remove this post (side panel with OPTION 1 unwanted). Windsor delete failed: account lacks instagram_manage_contents permission. Must be deleted in the Instagram app or after reconnecting Windsor with Facebook.",
-   "files_product_only": [
     "posts/at1-opt01-product-1.jpg",
     "posts/at1-opt01-product-2.jpg"
-   ]
+   ],
+   "status": "posted",
+   "media_id": "18077612879784931",
+   "posted_at": "2026-12-03T11:30:00+04:00",
+   "caption": "The first scent of a new home stays with a buyer long after handover day.\n\nThis leather case opens to a complete home fragrance set: hand wash, reed diffuser, linen spray and room scent, presented on soft suede. The case and every product inside can be customised and finished with your logo.\n\nA thoughtful key handover gift for Dubai developers who want new owners to feel at home from the first moment. ✨\n\nSwipe to see inside →\n\n📲 WhatsApp +971 58 804 8217 | sales@ncpuae.co\n\n#DubaiRealEstate #KeyHandover #PropertyHandover #WelcomeHome #DubaiProperty",
+   "previous_media_id": "18041287427897791",
+   "previous_note": "First version (with OPTION 1 panel) deleted manually by user on 3 Dec 2026."
   },
   {
    "id": "at-02",
@@ -174,10 +171,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt02-product-1.jpg",
+    "posts/at1-opt02-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt02-1.jpg",
     "posts/at1-opt02-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-04",
@@ -236,10 +237,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt03-product-1.jpg",
+    "posts/at1-opt03-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt03-1.jpg",
     "posts/at1-opt03-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-05",
@@ -336,10 +341,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt04-product-1.jpg",
+    "posts/at1-opt04-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt04-1.jpg",
     "posts/at1-opt04-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-08",
@@ -417,10 +426,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt05-product-1.jpg",
+    "posts/at1-opt05-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt05-1.jpg",
     "posts/at1-opt05-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-10",
@@ -498,10 +511,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt06-product-1.jpg",
+    "posts/at1-opt06-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt06-1.jpg",
     "posts/at1-opt06-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-12",
@@ -579,10 +596,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt07-product-1.jpg",
+    "posts/at1-opt07-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt07-1.jpg",
     "posts/at1-opt07-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-14",
@@ -660,10 +681,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt08-product-1.jpg",
+    "posts/at1-opt08-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt08-1.jpg",
     "posts/at1-opt08-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-16",
@@ -741,10 +766,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt09-product-1.jpg",
+    "posts/at1-opt09-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt09-1.jpg",
     "posts/at1-opt09-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-19",
@@ -822,10 +851,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt10-product-1.jpg",
+    "posts/at1-opt10-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt10-1.jpg",
     "posts/at1-opt10-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-22",
@@ -884,10 +917,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt11-product-1.jpg",
+    "posts/at1-opt11-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt11-1.jpg",
     "posts/at1-opt11-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-24",
@@ -946,10 +983,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt12-product-1.jpg",
+    "posts/at1-opt12-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt12-1.jpg",
     "posts/at1-opt12-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-26",
@@ -1008,10 +1049,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt13-product-1.jpg",
+    "posts/at1-opt13-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt13-1.jpg",
     "posts/at1-opt13-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-28",
@@ -1070,10 +1115,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt14-product-1.jpg",
+    "posts/at1-opt14-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt14-1.jpg",
     "posts/at1-opt14-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-30",
@@ -1132,10 +1181,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt15-product-1.jpg",
+    "posts/at1-opt15-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt15-1.jpg",
     "posts/at1-opt15-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at-32",
@@ -1194,10 +1247,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt16-product-1.jpg",
+    "posts/at1-opt16-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt16-1.jpg",
     "posts/at1-opt16-2.jpg"
-   ],
-   "status": "pending"
+   ]
   },
   {
    "id": "at1-opt17",
@@ -1218,10 +1275,14 @@
    "time": "11:00",
    "format": "post",
    "files": [
+    "posts/at1-opt17-product-1.jpg",
+    "posts/at1-opt17-product-2.jpg"
+   ],
+   "status": "pending",
+   "original_files": [
     "posts/at1-opt17-1.jpg",
     "posts/at1-opt17-2.jpg"
-   ],
-   "status": "pending"
+   ]
   }
  ],
  "reels": [

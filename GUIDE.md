@@ -29,3 +29,6 @@ corporate gift sets. Everything can be customised with the developer's logo.
 - Never use the hashtag count above 5. Never invent prices, quantities or delivery times.
 - **National Day season is over (after 2 Dec 2026).** Don't mention National Day / Eid Al Etihad / "55 years" or use
   #UAENationalDay / #EidAlEtihad. Skip any `theme: national_day` item that is still pending (set `status: "skipped"`).
+- **Images: product only (user request, 3 Dec 2026).** Never post a design with the "OPTION n" / "Products" side panel.
+  The `at1-*` carousels now point to `*-product-*.jpg` crops (originals kept in `original_files`). Check any new
+  design for such panels or text before sending it for approval.
