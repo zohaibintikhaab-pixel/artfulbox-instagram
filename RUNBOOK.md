@@ -17,11 +17,16 @@ the `reels` list for the afternoon run. The run's prompt says which list to use.
 3. Caption: use the item's `caption` if present. Otherwise write one following `GUIDE.md` exactly, from the item's
    `notes`, `kind` and `format`. Check: exactly 5 hashtags, no developer or brand names from the boxes,
    contact line present, under 2,200 characters.
-4. Publish with Windsor.ai `execute_action` (connector `instagram`, account `17841448784426945`):
+4. **Get the user's approval before publishing (required since 3 Dec 2026).** Do NOT publish in the scheduled run.
+   Instead: send the image(s) with `SendUserFile`, then `SendUserMessage` with the item id, kind, and the exact caption,
+   asking the user to reply "approve" (or with changes). Also send a `PushNotification` (<routine_summary> tags) saying
+   today's post/reel is ready for approval. Set the item's `status` to `awaiting_approval`, commit and push, then stop.
+   Only when the user replies in that session approving it, publish with Windsor.ai `execute_action`
+   (connector `instagram`, account `17841448784426945`):
    - `kind: image` → `create_image_post` with `image_url` and `caption` (add a short factual `alt_text`)
    - `kind: carousel` → `create_carousel_post` with `image_urls` (all files, in order) and `caption`
    - reels → `create_video_post` with `video_url`, `caption`, `share_to_feed: true`
-   The user approved this daily publishing when setting up the schedule; publish without asking again.
+   Items left in `awaiting_approval` from earlier days are not published automatically; list them in the next approval message.
 5. On success: set the item's `status` to `posted` and add `media_id`, `posted_at` (ISO, +04:00) and the final
    `caption`. Commit with a short message and push to `main` (use `-c push.negotiate=true`).
 6. On failure: retry once. If it still fails, set `status: "error"` with `error` text, commit and push, and
